@@ -231,10 +231,8 @@ function App() {
 
         {/* Right Sidebar - Fixed AI Chatbot (VS Code style) */}
         <aside className="lg:flex hidden w-96 border-l border-gray-200 bg-white shadow-2xl overflow-hidden flex-col">
-          <div className="bg-linear-to-r from-gray-800 to-gray-900 text-white px-5 py-4 flex items-center justify-between">
-            <h3 className="font-semibold text-lg">AI Resume Coach</h3>
-            <span className="text-xs opacity-80">Powered by Groq</span>
-          </div>
+          {/* <div className="bg-linear-to-r from-gray-800 to-gray-900 text-white px-5 py-4 flex items-center justify-between">
+          </div> */}
 
           <div className="flex-1 overflow-hidden">
             <AIChatbot resumeText={resumeText} jobDescription={jobDescription} />
